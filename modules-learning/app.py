@@ -1,3 +1,5 @@
+import sys, os
+
 # import modules
 # print(modules.greet("Moinul"))
 # print("Addition:", modules.add(20, 10))
@@ -29,7 +31,35 @@ from modules import Student, Calculator
 # print(student1.get_department())
 
 calculator = Calculator()
-print("Addition:", calculator.add(20, 10))
-print("Subtraction:", calculator.subtract(20, 10))
-print("Multiplication:", calculator.multiply(20, 10))
-print("Division:", calculator.divide(20, 10))
+# print("Addition:", calculator.add(20, 10))
+# print("Subtraction:", calculator.subtract(20, 10))
+# print("Multiplication:", calculator.multiply(20, 10))
+# print("Division:", calculator.divide(20, 10))
+
+
+#command Line Arguments
+
+# num1 = float(sys.argv[1])
+# operator = sys.argv[2]
+# num2 = float(sys.argv[3])
+
+# if operator == "add":
+#     output = calculator.add(num1, num2)
+# elif operator == "sub":
+#     output = calculator.subtract(num1, num2)
+# elif operator == "mul":
+#     output = calculator.multiply(num1, num2)
+# elif operator == "div":
+#     output = calculator.divide(num1, num2)
+# else:
+#     output = "Invalid number. Something wrong"
+
+# print(output)
+
+
+
+
+# Environment variables
+user = os.getenv("USER")
+password = os.getenv("password")
+print(password)
